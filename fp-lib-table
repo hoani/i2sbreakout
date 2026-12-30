@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "i2sbreakout") (type "KiCad") (uri "${KIPRJMOD}/i2sbreakout.pretty") (options "") (descr ""))
+)
